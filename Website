@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Bibhuprasad Sahu | Academic & Research Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --bg-primary: #0a0f1c;
+      --bg-secondary: #111827;
+      --bg-card: rgba(30, 41, 59, 0.55);
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent-gold: #f59e0b;
+      --accent-cyan: #38bdf8;
+      --accent-indigo: #818cf8;
+      --gradient-hero: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #f59e0b 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(56, 189, 248, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 88% 72%, rgba(245, 158, 11, 0.07) 0%, transparent 42%);
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(10, 15, 28, 0.82);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.95rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      background: var(--gradient-hero);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-cyan);
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      padding: 5.5rem 0 2.5rem;
+    }
+
+    .section-header {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding-top: 8.5rem;
+      padding-bottom: 4rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent-cyan);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .badge.gold {
+      background: rgba(245, 158, 11, 0.12);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: var(--accent-gold);
+    }
+
+    .hero h1 {
+      font-size: 3.35rem;
+      line-height: 1.15;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      color: var(--accent-cyan);
+      font-weight: 500;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-bio {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      margin-bottom: 1.8rem;
+      max-width: 650px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.78rem 1.45rem;
+      border-radius: 0.6rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #4f46e5);
+      color: #fff;
+      box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -5px rgba(56, 189, 248, 0.5);
+    }
+
+    .btn-outline {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    /* Profile Card */
+    .profile-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      backdrop-filter: blur(16px);
+      text-align: center;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.55);
+    }
+
+    .avatar-ring {
+      width: 145px;
+      height: 145px;
+      margin: 0 auto 1.25rem;
+      border-radius: 50%;
+      padding: 4px;
+      background: var(--gradient-hero);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-placeholder {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #1e293b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-main);
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      overflow: hidden;
+    }
+
+    /* Tip: Replace src with your actual photo filename (e.g., profile.jpg) in GitHub */
+    .avatar-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .id-list {
+      margin-top: 1.25rem;
+      text-align: left;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 1.15rem;
+      font-size: 0.86rem;
+    }
+
+    .id-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.4rem 0;
+      color: var(--text-muted);
+    }
+
+    .id-item span:last-child {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    /* Metrics Grid */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 1.15rem;
+      margin-top: 2rem;
+    }
+
+    .metric-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1rem;
+      padding: 1.35rem 1.15rem;
+      text-align: center;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .metric-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .metric-number {
+      font-size: 2.15rem;
+      font-weight: 700;
+      background: var(--gradient-hero);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.2;
+    }
+
+    .metric-label {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+      font-weight: 500;
+    }
+
+    /* Timeline (Experience & Education) */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    .timeline {
+      border-left: 2px solid rgba(56, 189, 248, 0.3);
+      padding-left: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.65rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 0.95rem;
+      padding: 1.35rem;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -1.92rem;
+      top: 1.55rem;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.2);
+    }
+
+    .timeline-date {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent-gold);
+      margin-bottom: 0.3rem;
+      display: block;
+    }
+
+    .timeline-role {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-org {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Awards & Patents Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.35rem;
+    }
+
+    .glass-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(245, 158, 11, 0.4);
+    }
+
+    .card-pill {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.22rem 0.65rem;
+      border-radius: 0.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pill-granted {
+      background: rgba(16, 185, 129, 0.16);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .pill-published {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .pill-award {
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--accent-gold);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+    }
+
+    /* Interactive Publications Filter */
+    .pub-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .tab-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      padding: 0.55rem 1.1rem;
+      border-radius: 0.55rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active, .tab-btn:hover {
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent-cyan);
+      border-color: var(--accent-cyan);
+    }
+
+    .search-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      padding: 0.58rem 1rem;
+      border-radius: 0.55rem;
+      font-size: 0.9rem;
+      min-width: 260px;
+      outline: none;
+    }
+
+    .search-box:focus {
+      border-color: var(--accent-cyan);
+    }
+
+    .pub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .pub-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--accent-cyan);
+      border-radius: 0.75rem;
+      padding: 1.2rem 1.4rem;
+      transition: background 0.2s ease;
+    }
+
+    .pub-item.book {
+      border-left-color: var(--accent-gold);
+    }
+
+    .pub-item.conf {
+      border-left-color: var(--accent-indigo);
+    }
+
+    .pub-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      margin-bottom: 0.45rem;
+      font-size: 0.78rem;
+    }
+
+    .pub-badge {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 0.18rem 0.55rem;
+      border-radius: 0.35rem;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    .pub-title {
+      font-weight: 600;
+      color: var(--text-main);
+      font-size: 0.98rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .pub-authors {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Skills & Memberships */
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .skill-tag {
+      background: rgba(129, 140, 248, 0.12);
+      border: 1px solid rgba(129, 140, 248, 0.28);
+      color: #c7d2fe;
+      padding: 0.4rem 0.85rem;
+      border-radius: 0.5rem;
+      font-size: 0.84rem;
+      font-weight: 500;
+    }
+
+    /* Contact & Footer */
+    .contact-box {
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.9));
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.25rem;
+      padding: 2.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .contact-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 0.65rem;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border-subtle);
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .two-col {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 {
+        font-size: 2.45rem;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="logo">Dr. Bibhuprasad Sahu</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience & Education</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#patents">Patents & Books</a></li>
+        <li><a href="#service">Expertise & Service</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="about" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="badge-row">
+            <span class="badge gold">PostDoc Scholar (LUCM, Malaysia)</span>
+            <span class="badge">SMIEEE</span>
+            <span class="badge">MISTE</span>
+            <span class="badge">MIE</span>
+          </div>
+          <h1>Dr. Bibhuprasad Sahu</h1>
+          <p class="hero-subtitle">Assistant Professor, Department of CSE &bull; Symbiosis Institute of Technology, Hyderabad</p>
+          <p class="hero-bio">
+            Motivated and research-oriented academician with a Ph.D. in Computer Science and Information Technology. Dedicated to innovative teaching, student mentorship, and cutting-edge interdisciplinary research in <strong>Machine Learning, Bio-inspired Metaheuristic Optimization, Cancer Biomarker Discovery, Deep Learning, and Software Engineering</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#publications" class="btn btn-primary"><i class="fa-solid fa-book-open"></i> Explore 100+ Publications</a>
+            <a href="mailto:bibhuprasad@ieee.org" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> bibhuprasad@ieee.org</a>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="avatar-ring">
+            <div class="avatar-placeholder">
+              <!-- Upload your headshot as photo.jpg in your repo to display it automatically -->
+              <img src="photo.jpg" alt="Dr. Bibhuprasad Sahu" onerror="this.style.display='none'; this.parentElement.innerText='BS';" />
+            </div>
+          </div>
+          <h3 style="font-size: 1.35rem;">Dr. Bibhuprasad Sahu</h3>
+          <p style="color: var(--accent-cyan); font-size: 0.88rem; font-weight: 500;">Ph.D. (CSE & IT) &bull; PostDoc Researcher</p>
+          <div class="id-list">
+            <div class="id-item">
+              <span>Scopus Author ID</span>
+              <span>57215917199</span>
+            </div>
+            <div class="id-item">
+              <span>Researcher ID</span>
+              <span>C-3148-2019</span>
+            </div>
+            <div class="id-item">
+              <span>IEEE Membership</span>
+              <span>98354059 (Senior)</span>
+            </div>
+            <div class="id-item">
+              <span>Location</span>
+              <span>Hyderabad / Odisha, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Research Impact Metrics -->
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-number">34</div>
+          <div class="metric-label">Journal Articles (12 Q1, 7 Q2)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number">54</div>
+          <div class="metric-label">Scopus Conferences</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number">14</div>
+          <div class="metric-label">Scopus Book Chapters</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number">06</div>
+          <div class="metric-label">Patents (1 Granted, 5 Pub.)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number">05</div>
+          <div class="metric-label">Best Paper & Research Awards</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number">16+</div>
+          <div class="metric-label">Years Teaching & Research</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Experience & Education -->
+  <section id="experience">
+    <div class="container">
+      <div class="two-col">
+        <!-- Academic Experience -->
+        <div>
+          <div class="section-header">
+            <span class="section-tag">Career Trajectory</span>
+            <h2 class="section-title">Academic Experience</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">July 2025 – Present</span>
+              <div class="timeline-role">Assistant Professor, Department of CSE</div>
+              <div class="timeline-org">Symbiosis Institute of Technology, Hyderabad Campus (Symbiosis International Deemed University, Pune)</div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">March 2022 – June 2025</span>
+              <div class="timeline-role">Assistant Professor, Department of Information Technology</div>
+              <div class="timeline-org">Vardhaman College of Engineering (Autonomous, NBA & NAAC A++), Hyderabad</div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">July 2013 – March 2022</span>
+              <div class="timeline-role">Assistant Professor, Department of CSE</div>
+              <div class="timeline-org">GIFT Autonomous College (NBA & NAAC A++), Bhubaneswar, Odisha</div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">February 2011 – July 2013</span>
+              <div class="timeline-role">Assistant Professor, Department of CSE</div>
+              <div class="timeline-org">Rahul Institute of Engineering and Technology (RIET), Berhampur, Odisha</div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">August 2009 – February 2010</span>
+              <div class="timeline-role">Lecturer</div>
+              <div class="timeline-org">Berhampur School of Engineering and Technology, Berhampur, Odisha</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div>
+          <div class="section-header">
+            <span class="section-tag">Academic Credentials</span>
+            <h2 class="section-title">Education & Theses</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-date">December 2025 – Present</span>
+              <div class="timeline-role">PostDoctoral Scholar</div>
+              <div class="timeline-org">Lincoln University College, Malaysia (LUCM)</div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">2017 – August 2025</span>
+              <div class="timeline-role">Ph.D. in Computer Science & Information Technology</div>
+              <div class="timeline-org">Maharaja Sriram Chandra Bhanja Deo University (formerly North Orissa University), Baripada, Odisha<br/><em>Thesis: "Application of Evolutionary Algorithms for Biomarker Detection in Cancer Datasets"</em></div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">2009 – 2011</span>
+              <div class="timeline-role">Master of Technology (M.Tech) in CSE</div>
+              <div class="timeline-org">NIST University, Berhampur (Affiliated to BPUT, Rourkela)<br/><em>Thesis: "Distributed Routing Using Topology Database and Cluster Techniques"</em></div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">2006 – 2009</span>
+              <div class="timeline-role">Bachelor of Technology (B.Tech)</div>
+              <div class="timeline-org">Sree Sastha Institute of Engineering and Technology, Anna University, Chennai</div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">2001 – 2004</span>
+              <div class="timeline-role">Diploma in Information Technology</div>
+              <div class="timeline-org">State Council for Technical Education & Vocational Training, Bhubaneswar, Odisha</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Honors & Awards -->
+  <section id="awards">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Recognition</span>
+        <h2 class="section-title">Honors & Best Paper Awards</h2>
+      </div>
+      <div class="cards-grid">
+        <div class="glass-card">
+          <span class="card-pill pill-award">2026 &bull; Best Conference Paper</span>
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.45rem;">Novel Fuzzy mRMR-Guided Binary Rain Optimizer for Accurate Cancer Prediction</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">ICCMM 2026, Muffakham Jah College of Engineering and Technology, Hyderabad.</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-award">2026 &bull; Best Conference Paper</span>
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.45rem;">Surrogate-Augmented Secretary Bird Optimization: A Novel Pathway to Parkinson's Disease Prediction</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">ICRTC-2026, Uttar Pradesh, India.</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-award">2024 &bull; Best Conference Paper</span>
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.45rem;">BLESS: Blockchain-Enhanced Intelligent Security System using BPSO and AVOA for Smart Home Network</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">ICAAIMLS-2024, Bhubaneswar, Odisha.</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-award">2021 &bull; Best Conference Paper</span>
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.45rem;">BPSO-PSO-SVM: An Integrated Approach for Cancer Diagnosis</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">4th International Conference on Big Data and Cloud Computing, Karunya University, Coimbatore.</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-award">2016 &bull; Best Researcher Award</span>
+          <h3 style="font-size: 1.12rem; margin-bottom: 0.45rem;">Department-wise Best Researcher Award (₹50,000 Cash Prize)</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">Awarded on Independence Day at GIFT Autonomous College, Bhubaneswar, Odisha.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications Explorer -->
+  <section id="publications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Scholarly Output</span>
+        <h2 class="section-title">Selected Research Publications</h2>
+      </div>
+
+      <div class="pub-controls">
+        <div class="filter-tabs">
+          <button class="tab-btn active" onclick="filterPubs('all', this)">All Highlighted (35)</button>
+          <button class="tab-btn" onclick="filterPubs('journal', this)">SCI / Scopus Journals</button>
+          <button class="tab-btn" onclick="filterPubs('book', this)">Book Chapters</button>
+          <button class="tab-btn" onclick="filterPubs('conf', this)">Conferences</button>
+        </div>
+        <input type="text" id="pubSearch" class="search-box" placeholder="Search by keyword, journal, year..." onkeyup="searchPubs()" />
+      </div>
+
+      <div class="pub-list" id="pubList">
+        <!-- Journals -->
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 3.8</span>
+            <span style="color: var(--accent-cyan);">Scientific Reports (2026)</span>
+          </div>
+          <div class="pub-title">Interpretable federated multi-agent framework for energy-efficient resource management and predictive service optimization in industrial IoT networks</div>
+          <div class="pub-authors">Punitha Arockiasamy, Hema Sree P, Saranya K, <strong>Bibhuprasad Sahu</strong></div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 3.8</span>
+            <span style="color: var(--accent-cyan);">Scientific Reports (2026)</span>
+          </div>
+          <div class="pub-title">Robust Feature Selection for Cancer Microarray Data Using a Hybrid mRMR and Binary Lion Optimization Algorithm</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong>, Amrutanshu Panigrahi, Abhilash Pati, B K Madhavi, Janmejaya Mishra, Ram Kaji Budhathoki, Saurav Mallik</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 3.8</span>
+            <span style="color: var(--accent-cyan);">Scientific Reports (2026)</span>
+          </div>
+          <div class="pub-title">Monsoon rainfall prediction using a BiLSTM model with an attention mechanism: a case study of Odisha state</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong>, Amrutanshu Panigrahi, Abhilash Pati, Sarat Chandra Sahu</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1</span>
+            <span style="color: var(--accent-cyan);">Discover Artificial Intelligence (2026)</span>
+          </div>
+          <div class="pub-title">A hybrid hierarchical multimodal learning with autoencoders, vision transformers and deep belief networks for liver cancer detection</div>
+          <div class="pub-authors">T Haripriya, K Dharmarajan, Subrata Chowdhury, Amrutanshu Panigrahi, Abhilash Pati, <strong>Bibhuprasad Sahu</strong></div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 3.8</span>
+            <span style="color: var(--accent-cyan);">Scientific Reports (2026)</span>
+          </div>
+          <div class="pub-title">Hybrid digital twin and reinforcement framework for intelligent network slicing and dynamic resource allocation in 5G edge computing environments</div>
+          <div class="pub-authors">Punitha Arockiasamy, P Hema Sree, K Saranya, <strong>Bibhuprasad Sahu</strong></div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q2</span>
+            <span style="color: var(--accent-cyan);">Recent Patents on Engineering (2026)</span>
+          </div>
+          <div class="pub-title">Kernel-based Chaotic Channa Argus Optimizer (KCCAO) For Feature Selection for Disease Prediction</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong>, Amrutanshu Panigrahi, Abhilash Pati, Sachi Nandan Mohanty</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q2 &bull; IF 6.2</span>
+            <span style="color: var(--accent-cyan);">Frontiers in Genetics (2025)</span>
+          </div>
+          <div class="pub-title">aiGeneR 3.0: an enhanced deep network model for resistant strain identification and multi-drug resistance prediction in Escherichia coli causing urinary tract infection using next-generation sequencing data</div>
+          <div class="pub-authors">Debasish Swapnesh Kumar Nayak, Abhilash Pati, Amrutanshu Panigrahi, Mudassir Khan, Bayan Alabdullah, Santanu Kumar Sahoo, <strong>Bibhuprasad Sahu</strong>, Abrar Almjally, Saurav Mallik</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 2.5</span>
+            <span style="color: var(--accent-cyan);">Computer Modeling in Engineering & Sciences (2025)</span>
+          </div>
+          <div class="pub-title">Harnessing TLBO-Enhanced Cheetah Optimizer for Optimal Feature Selection in Cancer Data</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong>, Amrutanshu Panigrahi, Abhilash Pati, Ashis Kumar Pati, Janmejaya Mishra, Naim Ahmad, Salman Arafath Mohammed, Saurav Mallik</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 3.8</span>
+            <span style="color: var(--accent-cyan);">Scientific Reports (2025)</span>
+          </div>
+          <div class="pub-title">Enhancing Blockchain Transaction Classification with Ensemble Learning Approaches</div>
+          <div class="pub-authors">Amrutanshu Panigrahi, Abhilash Pati, <strong>Bibhuprasad Sahu</strong>, Rourab Paul, Ajit Kumar Nayak, Subrata Chowdhury, Ramya Govindaraj, J Shreyas</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 2.1</span>
+            <span style="color: var(--accent-cyan);">CMC - Computers, Materials & Continua (2025)</span>
+          </div>
+          <div class="pub-title">Advanced ECG Signal Analysis for Cardiovascular Disease Diagnosis using AVOA Optimized Ensembled Deep Transfer Learning Approaches</div>
+          <div class="pub-authors">Amrutanshu Panigrahi, Abhilash Pati, <strong>Bibhuprasad Sahu</strong>, Ashis Kumar Pati, Subrata Chowdhury, Khursheed Aurangzeb, Nadeem Javaid, Sheraz Aslam</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 3.4</span>
+            <span style="color: var(--accent-cyan);">IEEE Access (2024)</span>
+          </div>
+          <div class="pub-title">Simulating Fog of Medical Things: Research Challenges and Opportunities</div>
+          <div class="pub-authors">Abhilash Pati, Amrutanshu Panigrahi, Manoranjan Parhi, Binod Kumar Pattanayak, <strong>Bibhuprasad Sahu</strong>, Shashi Kant</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1 &bull; IF 3.4</span>
+            <span style="color: var(--accent-cyan);">IEEE Access (2023)</span>
+          </div>
+          <div class="pub-title">En-Min Whale: An ensemble approach based on MRMR and Whale optimization for cancer diagnosis</div>
+          <div class="pub-authors">Amrutanshu Panigrahi, Abhilash Pati, <strong>Bibhuprasad Sahu</strong>, Manmathnath Das, Debashis Swapnesh Kumar Nayak, Ghanashyam Sahoo, Shashi Kant</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">SCI-Q1</span>
+            <span style="color: var(--accent-cyan);">IEEE Access (2022)</span>
+          </div>
+          <div class="pub-title">CTB-PKI: Clustering and Trust Enabled Blockchain based PKI System for Efficient Communication in P2P Network</div>
+          <div class="pub-authors">Amrutanshu Panigrahi, Ajit Kumar Nayak, Rourab Paul, <strong>Bibhuprasad Sahu</strong>, Shashi Kant</div>
+        </div>
+
+        <div class="pub-item journal" data-cat="journal">
+          <div class="pub-meta">
+            <span class="pub-badge">Q3 &bull; IF 2.512</span>
+            <span style="color: var(--accent-cyan);">International Journal of Information Technology - Springer (2021)</span>
+          </div>
+          <div class="pub-title">CMBA-SVM: a clinical approach for Parkinson's disease diagnosis</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong> and Sachinandan Mohanty</div>
+        </div>
+
+        <!-- Book Chapters -->
+        <div class="pub-item book" data-cat="book">
+          <div class="pub-meta">
+            <span class="pub-badge">Book Chapter &bull; Springer (2026)</span>
+            <span style="color: var(--accent-gold);">Studies in Rhythm Engineering</span>
+          </div>
+          <div class="pub-title">Computational Detection of Pigmented Skin Cancer Images Using Machine Learning and Optimization Techniques</div>
+          <div class="pub-authors">Amrutanshu Panigrahi, Abhilash Pati, <strong>Bibhuprasad Sahu</strong>, S. Mohamed, Manoranjan Parhi</div>
+        </div>
+
+        <div class="pub-item book" data-cat="book">
+          <div class="pub-meta">
+            <span class="pub-badge">Book Chapter &bull; CRC Press (2025)</span>
+            <span style="color: var(--accent-gold);">Digital Farming: Case Studies and Applications of IoT and AI in Agriculture</span>
+          </div>
+          <div class="pub-title">AgriSCM: A Blockchain-Powered Agricultural Supply Chain Management</div>
+          <div class="pub-authors">Amrutanshu Panigrahi, Abhilash Pati, <strong>Bibhuprasad Sahu</strong>, S. Mohamed, Manoranjan Parhi</div>
+        </div>
+
+        <div class="pub-item book" data-cat="book">
+          <div class="pub-meta">
+            <span class="pub-badge">Book Chapter &bull; NOVA (2025)</span>
+            <span style="color: var(--accent-gold);">Sustainability of Digital Twin and Metaverse for Consumer Health</span>
+          </div>
+          <div class="pub-title">IMBM: Integrating Metaverse, Blockchain, and Machine Learning models for effective disease diagnosis</div>
+          <div class="pub-authors">Amrutanshu Panigrahi, Abhilash Pati, <strong>Bibhuprasad Sahu</strong>, S. Mohamed, Manoranjan Parhi</div>
+        </div>
+
+        <div class="pub-item book" data-cat="book">
+          <div class="pub-meta">
+            <span class="pub-badge">Book Chapter &bull; Bentham Science (2025)</span>
+            <span style="color: var(--accent-gold);">Advanced Explorations in Deep Learning, Computer Vision, and IoT</span>
+          </div>
+          <div class="pub-title">EHMLA: An Ensembled Hybrid Machine Learning Approach for Enhanced Disease Diagnosis</div>
+          <div class="pub-authors">Sambit Ranjan Pattanayak, Umang Agrawal, Abhilash Pati, Amrutanshu Panigrahi, <strong>Bibhuprasad Sahu</strong>, Sourav Mallik</div>
+        </div>
+
+        <div class="pub-item book" data-cat="book">
+          <div class="pub-meta">
+            <span class="pub-badge">Book Chapter &bull; Springer (2021)</span>
+            <span style="color: var(--accent-gold);">Blockchain Technology: Applications and Challenges</span>
+          </div>
+          <div class="pub-title">Application of Blockchain as a solution to the real-world issues in health care system</div>
+          <div class="pub-authors">A. Panigrahi, <strong>B. Sahu</strong>, S.S. Panigrahi, A.K. Jena, Md. Sahil Khan</div>
+        </div>
+
+        <!-- Conferences -->
+        <div class="pub-item conf" data-cat="conf">
+          <div class="pub-meta">
+            <span class="pub-badge">Conference &bull; 2026</span>
+            <span style="color: var(--accent-indigo);">6th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS)</span>
+          </div>
+          <div class="pub-title">Hybrid Multi-Filter and Goat Optimization-Based Feature Selection with SVM and XGBoost for Cancer Classification</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong>, Vinutha Ragavaiah Sethupathy Sarma, Amrutanshu Panigrahi, Abhilash Pati, Pasuluri Binduswetha, Aahana Dash</div>
+        </div>
+
+        <div class="pub-item conf" data-cat="conf">
+          <div class="pub-meta">
+            <span class="pub-badge">IEEE Conference &bull; 2026</span>
+            <span style="color: var(--accent-indigo);">IEEE International Conference for Convergence in Computing Technology (I3CTCON)</span>
+          </div>
+          <div class="pub-title">Enhancing Fetal Health Evaluation Through Lyrebird-Driven Ensemble Deep Transfer Learning on CTG Data</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong>, Amrutanshu Panigrahi, Abhilash Pati, Bibhuti Bhushan Dash, Utpal Chandra De, Sudhansu Shekhar Patra</div>
+        </div>
+
+        <div class="pub-item conf" data-cat="conf">
+          <div class="pub-meta">
+            <span class="pub-badge">Conference &bull; 2026</span>
+            <span style="color: var(--accent-indigo);">International Conference on Emerging Smart Computing and Informatics (ESCI)</span>
+          </div>
+          <div class="pub-title">Feature selection from Gene expression Microarray Alzheimer's disease (AD) Datasets using Binary Election Optimizer with Deep mRMR</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong>, Amrutanshu Panigrahi, Abhilash Pati, Manoranjan Dash, Janmejaya Mishra, Chetan Aher</div>
+        </div>
+
+        <div class="pub-item conf" data-cat="conf">
+          <div class="pub-meta">
+            <span class="pub-badge">International Conference &bull; London, UK (2025)</span>
+            <span style="color: var(--accent-indigo);">10th International Conference on Micro-Electronics, Electromagnetics and Telecommunications (ICMEET)</span>
+          </div>
+          <div class="pub-title">TrustRank-PKI: A Blockchain-Based PKI using Adaptive Trust-Aware Consensus for Identity and Certificate Management</div>
+          <div class="pub-authors">Amrutanshu Panigrahi, Amaresh Parida, Abhilash Pati, <strong>Bibhuprasad Sahu</strong>, Janmejaya Mishra, Santosh Reddy Addula</div>
+        </div>
+
+        <div class="pub-item conf" data-cat="conf">
+          <div class="pub-meta">
+            <span class="pub-badge">IEEE Conference &bull; 2025</span>
+            <span style="color: var(--accent-indigo);">3rd IEEE International Conference on Network, Multimedia, and Information Technology (NMITCON)</span>
+          </div>
+          <div class="pub-title">Minimum Redundancy Maximum Relevance Enhanced Binary Zebra Optimization for Cancer Prediction</div>
+          <div class="pub-authors"><strong>Bibhuprasad Sahu</strong>, Amrutanshu Panigrahi, Abhilash Pati, Ruqsar Zaitoon, Ramakanta Behera, Janmejaya Mishra</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Patents & Books Authored -->
+  <section id="patents">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Intellectual Property & Authorship</span>
+        <h2 class="section-title">Patents & Authored Books</h2>
+      </div>
+      <div class="cards-grid">
+        <div class="glass-card">
+          <span class="card-pill pill-granted">Patent Granted &bull; No. 544517</span>
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.45rem;">Novel Deep Learning Based Intelligent Robust Early Sepsis Prediction Model</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">Application No. 202241041912 &bull; Granted: 09-07-2024</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-published">Patent Published &bull; Nov 2024</span>
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.45rem;">Deep Learning Based Prediction of Academic Performance of Students in Higher Education Influenced by Internet Usage</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">Application No: 202411083490 A</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-published">Patent Published</span>
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.45rem;">A Novel IoT & Machine Learning-Based Dynamic Alert System for Drowsy Driver Detection</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">Patent Application ID: 202231006038</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-published">Patent Published</span>
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.45rem;">Intelligent Cloud Computing & IoT Based Voice Controlled Car</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">CBR Number: 36707</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-published">Patent Published</span>
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.45rem;">A Novel Photoplethysmograph IoT-Based Device to Determine Heart Rate Using Blood Volume Measurement</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">Patent Application ID: 202031055451</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-published">Patent Published</span>
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.45rem;">A Novel Dynamic and Adaptive E-Learning System Attendance and Feedback System</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">Patent Application ID: 202031048693</p>
+        </div>
+        <div class="glass-card">
+          <span class="card-pill pill-award">Textbooks Authored</span>
+          <h3 style="font-size: 1.1rem; margin-bottom: 0.45rem;">1. Principles and Practices of Software Engineering<br/>2. Advanced Computer Architecture</h3>
+          <p style="color: var(--text-muted); font-size: 0.85rem;">Published academic textbooks for Computer Science & Engineering curricula.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expertise, Reviewer Roles & Memberships -->
+  <section id="service">
+    <div class="container">
+      <div class="two-col">
+        <div class="glass-card">
+          <span class="section-tag">Teaching & Technical Domain</span>
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem;">Subject Expertise & Certifications</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">Postgraduate teaching specializations, technical diplomas, and NPTEL Faculty Development Programs (FDP):</p>
+          <div class="tag-cloud">
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Deep Learning</span>
+            <span class="skill-tag">Bio-inspired Metaheuristics</span>
+            <span class="skill-tag">Software Engineering</span>
+            <span class="skill-tag">Operating Systems</span>
+            <span class="skill-tag">Database Systems</span>
+            <span class="skill-tag">Advanced Computer Architecture</span>
+            <span class="skill-tag">NPTEL FDP: Fundamentals of AI</span>
+            <span class="skill-tag">NPTEL FDP: Real-Time OS</span>
+            <span class="skill-tag">PGDCA & ADCH & NT</span>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 1.25rem;">
+            <strong>Languages:</strong> Odia (Native), English (C1 Proficient), Hindi (C1 Proficient)
+          </p>
+        </div>
+
+        <div class="glass-card">
+          <span class="section-tag">Academic Service</span>
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem;">Editorial Reviewer & Societies</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 0.85rem;"><strong>Peer Reviewer for Reputed International Journals:</strong></p>
+          <div class="tag-cloud" style="margin-bottom: 1.35rem;">
+            <span class="skill-tag">Scientific Reports (Nature)</span>
+            <span class="skill-tag">IEEE Access</span>
+            <span class="skill-tag">Springer Nature</span>
+            <span class="skill-tag">MDPI</span>
+            <span class="skill-tag">PeerJ</span>
+            <span class="skill-tag">IJRES</span>
+            <span class="skill-tag">Hindawi</span>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.75;">
+            <strong>Professional Memberships:</strong><br/>
+            &bull; Senior Member IEEE (Hyderabad Section, ID: 98354059)<br/>
+            &bull; Member, The Institution of Engineers (India) (M-1738687)<br/>
+            &bull; Life Member, Indian Society for Technical Education (MISTE)<br/>
+            &bull; Member, International Association of Engineers (IAENG)
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact & Academic Correspondence</h2>
+      </div>
+      <div class="contact-box">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div style="font-weight: 600; margin-bottom: 0.2rem;">Email Addresses</div>
+            <div style="color: var(--text-muted); font-size: 0.9rem;">
+              <a href="mailto:bibhuprasad@ieee.org" style="color: var(--accent-cyan); text-decoration: none;">bibhuprasad@ieee.org</a><br/>
+              <a href="mailto:prasadnikhil176@gmail.com" style="color: var(--text-muted); text-decoration: none;">prasadnikhil176@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <div style="font-weight: 600; margin-bottom: 0.2rem;">Phone / WhatsApp</div>
+            <div style="color: var(--text-muted); font-size: 0.9rem;">+91 9861602690</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-building-columns"></i></div>
+          <div>
+            <div style="font-weight: 600; margin-bottom: 0.2rem;">Current Affiliation</div>
+            <div style="color: var(--text-muted); font-size: 0.9rem;">Department of CSE, Symbiosis Institute of Technology, Hyderabad Campus</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div style="font-weight: 600; margin-bottom: 0.2rem;">Permanent Address</div>
+            <div style="color: var(--text-muted); font-size: 0.9rem;">Shanti Nagar 2nd Lane, Haridakhandi, PO: Panigrahi Pentho Street, Dist-Ganjam, Pin-760006, Odisha, India</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Dr. Bibhuprasad Sahu. All Rights Reserved. &bull; Scopus ID: 57215917199 &bull; Researcher ID: C-3148-2019</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Filtering Script -->
+  <script>
+    let currentCat = 'all';
+
+    function filterPubs(category, btn) {
+      currentCat = category;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      searchPubs();
+    }
+
+    function searchPubs() {
+      const query = document.getElementById('pubSearch').value.toLowerCase();
+      const items = document.querySelectorAll('.pub-item');
+      items.forEach(item => {
+        const matchesCat = currentCat === 'all' || item.getAttribute('data-cat') === currentCat;
+        const matchesText = item.innerText.toLowerCase().includes(query);
+        item.style.display = (matchesCat && matchesText) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
